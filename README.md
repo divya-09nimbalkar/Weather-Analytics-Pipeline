@@ -20,7 +20,7 @@ This project demonstrates **ETL (Extract → Transform → Load)**, **model trai
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 ```
 Weather_Analytics_Pipeline/
 │
@@ -52,10 +52,10 @@ Weather_Analytics_Pipeline/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/Weather_Analytics_Pipeline.git
+   git clone https://github.com/divya-09nimbalkar/Weather_Analytics_Pipeline.git
    cd Weather_Analytics_Pipeline
    ```
 
@@ -73,7 +73,7 @@ Weather_Analytics_Pipeline/
 
 ---
 
-## 🛠️ Usage
+##  Usage
 
 ### Step 1: Extract raw data
 ```bash
@@ -103,12 +103,12 @@ streamlit run src/dashboard.py
 
 ---
 
-## 📓 Jupyter Notebook
+##  Jupyter Notebook
 Use `notebooks/exploration.ipynb` for interactive data exploration and pipeline testing.
 
 ---
 
-## 🧪 Testing
+##  Testing
 Run unit tests with:
 ```bash
 pytest
@@ -116,10 +116,6 @@ pytest
 
 ---
 
-## 🔮 Future Improvements
-- Integrate with real weather APIs (e.g., OpenWeatherMap).
-- Add advanced forecasting models (ARIMA, LSTMs).
-- Expand dashboard with temperature trends, rainfall predictions, and alerts.
 
 ---
 
