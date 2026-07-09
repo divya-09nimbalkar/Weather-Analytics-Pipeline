@@ -2,14 +2,14 @@
 ---
 
 ```markdown
-# 🌦️ Weather Analytics Pipeline
+# Weather Analytics Pipeline
 
 A modular data engineering and machine learning pipeline for weather analytics.  
 This project demonstrates **ETL (Extract → Transform → Load)**, **model training**, **prediction**, and an interactive **Streamlit dashboard** for visualizing weather data.
 
 ---
 
-## 🚀 Features
+##  Features
 - **Extract**: Collect raw weather data (dummy or API).
 - **Transform**: Clean and preprocess datasets.
 - **Load**: Save processed data into structured folders.
